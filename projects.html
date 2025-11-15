@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CoolKouls</title>
+        <meta charset="UTF-8">
+        <meta name="description" content="This website shows off CoolKouls' projects">
+        <meta name="author" content="Arsh Koul">
+        <link rel="stylesheet" type="text/css" href="style.css">
+    </head>
+    <body>
+        <div id = "container">
+            <div id = "header">
+                <img id = "logo" src="images/coolKoulsLogo.png" alt="Logo" height="75">
+                
+                <ul id = "nav">
+                    <li> <a href="home.html" >Home</a></li>
+                    <li> <a href="about.html" >About</a></li>
+                    <li> <a href="projects.html" >Projects</a></li>
+                </ul>
+            </div>
+            <div id = "content">
+                
+            </div>
+        </div>
+        <script>
+            class project {
+                constructor(title, images, description){
+                    this.title = title;
+                    this.images = images;
+                    this.description = description;
+                    this.index = 0;
+                }
+                show(){
+                    const container = document.getElementById("content");
+                    const projectContainer = document.createElement("div");
+                    projectContainer.className = "proj";
+                    container.appendChild(projectContainer);
+
+                    const imgTitle = document.createElement("h1");
+                    imgTitle.textContent = this.title;
+                    projectContainer.appendChild(imgTitle);
+
+                    let leftButton = document.createElement("img");
+                    leftButton.className = "button";
+                    leftButton.src = "buttons/leftButton.png";
+                    leftButton.onclick = () => this.updateImage(-1);
+                    projectContainer.appendChild(leftButton);
+
+                    let imgcontainer = document.createElement("div");
+                    imgcontainer.className = "imgContainer";
+                    projectContainer.appendChild(imgcontainer);
+
+                    let imgelem = document.createElement("img");
+                    imgelem.src = this.images[0];
+                    imgelem.alt = this.title + " Image";
+                    imgelem.id = this.title;
+                    imgcontainer.appendChild(imgelem);
+
+                    let rightButton = document.createElement("img");
+                    rightButton.className = "button";
+                    rightButton.src = "buttons/rightButton.png";
+                    rightButton.onclick = () => this.updateImage(1);
+                    projectContainer.appendChild(rightButton);
+
+                    const descriptionContainer = document.createElement("div");
+                    descriptionContainer.className = "projdesc";
+                    projectContainer.appendChild(descriptionContainer);
+
+                    const desc = document.createElement("h3");
+                    desc.textContent = this.description;
+                    descriptionContainer.appendChild(desc);
+                }
+
+                updateImage(direction){
+                    let image = document.getElementById(this.title);
+                    this.index += direction;
+                    if(this.index == -1){
+                        this.index = this.images.length-1;
+                    }
+                    else if(this.index == this.images.length){
+                        this.index = 0;
+                    }
+                    image.src = this.images[this.index];
+                }
+            }
+
+            let projects = [
+                // new project("Leaf Chandelier", ["images/chandelier.jpg", "images/mosaic.jpg"], "This is a chandelier made in the shape of a leaf. The lamp shades are made out of epoxy resin."),
+                // new project("Duplicate project", ["images/mosaic.jpg", "images/chandelier.jpg"], "This is a duplicate project to test."),
+                // new project("Xman Tornado v3", ["images/tornadov3/tornadov3img1.webp", "images/tornadov3/tornadov3img2.webp", "images/tornadov3/tornadov3img3.webp", "images/tornadov3/tornadov3img4.webp"], "This is the xman tornado v3. It has a dual adjustment system that can be used without a tool. It has corner to core magnets, and it's normal magnets have adjustable strength.")
+                new project("Decorative Bottles", ["images/Decorative Bottles/bottle1.jpg", "images/Decorative Bottles/bottle2.jpg", "images/Decorative Bottles/bottle3.jpg", "images/Decorative Bottles/bottle4.jpg"], "These are glass bottles that we decorated and made into showpieces."),
+                new project("Book Stand", ["images/Book Stand/bookstand1.jpg", "images/Book Stand/bookstand2.jpg"], "This is a book/tablet stand that we made. It has 3 positions that you can set it to."),
+                new project("Hibiscus Tree", ["images/Hibiscus Tree/hibiscusTree1.jpg", "images/Hibiscus Tree/hibiscusTree2.jpg"], "We converted the remains of a hibiscus tree into this showpiece. We also added a battery operated multicolored string light that you can control with a remote"),
+                new project("Eagle Statuette", ["images/Eagle/eagleStatuette.jpg"], "This is an eagle and a stand for it that we made out of wood and painted."),
+                new project("Mantle Clock", ["images/Mantle Clock/mantleClock.jpg"], "This is a mantle clock that we made from a tree trunk."),
+                new project("Modular Phone Stand", ["images/Modular Phone Stand/phoneStand1.jpg", "images/Modular Phone Stand/phoneStand2.jpg", "images/Modular Phone Stand/phoneStand3.jpg"], "This is a phone stand made out of wood. You can take it apart to carry it and there is a slot to pass a cable through so you can charge your phone."),
+                new project("Decorative Mirrors", ["images/Decorative Mirrors/decorativeMirrors.jpg"], "This is a showpiece made with mirrors and plastic spoons."),
+                new project("Expandable Phone Stand", ["images/Expandable Phone Stand/expandablePhoneStand1.jpg", "images/Expandable Phone Stand/expandablePhoneStand2.jpg", "images/Expandable Phone Stand/expandablePhoneStand3.jpg", "images/Expandable Phone Stand/expandablePhoneStand4.jpg"], "This is a phone stand that can open to hold larger phones."),
+                new project("Phone Stand", ["images/Phone Stand/phoneStand.jpg"], "This is a wooden phone stand."),
+                new project("Phone/Headphone Stand", ["images/Phone-Headphone Stand/phone-headphoneStand1.jpg", "images/Phone-Headphone Stand/phone-headphoneStand2.jpg"], "This is a phone and headset stand made out of wood."),
+                new project("Deer Head", ["images/Deer Head/deerHead1.jpg", "images/Deer Head/deerHead2.jpg"], "This is a deer head made from many pieces of wood connected together."),
+                new project("Fish Chandelier", ["images/Fish Chandelier/fishChandelier1.jpg", "images/Fish Chandelier/fishChandelier2.jpg"], "This is a chandelier in the shape of a fish. It is made from wood, galvanized steel, pvc pipes, and mason jars."),
+                new project("Pantry Sign", ["images/Pantry Sign/pantrySign.jpg"], "A decorative sign hung next to the pantry."),
+                new project("Coat Hanger", ["images/Coat Hanger/coatHanger.jpg"], "This is a decorative coat hanger made out of bamboo."),
+                new project("Key Box", ["images/Key Box/keyBox1.jpg", "images/Key Box/keyBox2.jpg"], "A wooden key box that we painted."),
+                new project("Wall Painting", ["images/Wall Painting/wallPainting.jpg"], "A 3D building tops pattern that we painted on our wall."),
+                new project("Sofa Table", ["images/Sofa Table/sofaTable1.jpg", "images/Sofa Table/sofaTable2.jpg"], "A small table on the sofa armrest that holds remotes, a plate, and a cup."),
+                new project("Wall Clock", ["images/Wall Clock/wallClock.jpg"], "A big wall clock made out of wood."),
+                new project("Texas Clock", ["images/Texas Clock/texasClock1.jpg", "images/Texas Clock/texasClock2.jpg", "images/Texas Clock/texasClock3.jpg", "images/Texas Clock/texasClock4.jpg"], "A clock made from wood and epoxy resin with a light inside."),
+                new project("Houston Skyline", ["images/Houston Skyline/houstonSkyline1.jpg", "images/Houston Skyline/houstonSkyline2.jpg", "images/Houston Skyline/houstonSkyline3.jpg", "images/Houston Skyline/houstonSkyline4.jpg"], "A painting of the Houston skyline made with melted crayons in a floating frame. We also added a spotlight above it."),
+                new project("Showpiece stands", ["images/Showpiece Stands/showpieceStands1.jpg", "images/Showpiece Stands/showpieceStands2.jpg", "images/Showpiece Stands/showpieceStands3.jpg"], "These are stands for showpieces or phones.")
+                
+            ];
+            projects[projects.length-1].show();
+            for(let i = projects.length-2; i>=0; i--){
+                content.appendChild(document.createElement("hr"));
+                projects[i].show();
+            }
+        </script>
+    </body>
+</html>
