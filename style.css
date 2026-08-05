@@ -1,90 +1,193 @@
+:root {
+    --ink: #222019;
+    --muted: #6d6a60;
+    --paper: #f7f4ed;
+    --card: #fffdf8;
+    --wood: #a6532b;
+    --wood-dark: #79391e;
+    --line: #ded8ca;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: gray;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-a{
-    text-decoration: none;
-    color: black;
+main {
+    flex: 1;
 }
 
-#container {
-    background-color: white;
-    width: 1200px;
-    margin-left: auto;
-    margin-right: auto;
+.site-logo {
+    display: block;
+    width: auto;
+    height: 58px;
 }
 
-#header {
-    background-color: lightblue;
-    color: black;
-    overflow: auto;
-    padding: 10px;
+.navbar {
+    --bs-navbar-padding-y: .65rem;
 }
 
-
-#logo{
-    float: left;
+.nav-link {
+    color: var(--ink);
+    font-weight: 600;
+    padding-inline: .8rem !important;
+    border-radius: .4rem;
 }
 
-#nav{
-    float: right;
-    overflow:auto;
-    list-style-type: none;
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.active {
+    color: var(--wood-dark) !important;
+    background: #f1e9dc;
 }
 
-#nav li{
-    float: left;
-    padding: 10px;
+.btn-primary {
+    --bs-btn-bg: var(--wood);
+    --bs-btn-border-color: var(--wood);
+    --bs-btn-hover-bg: var(--wood-dark);
+    --bs-btn-hover-border-color: var(--wood-dark);
+    --bs-btn-active-bg: var(--wood-dark);
+    --bs-btn-active-border-color: var(--wood-dark);
 }
 
-#nav li:hover {
-    background-color: lightgray;
+.hero-section,
+.page-section {
+    padding: clamp(3rem, 7vw, 6rem) 0;
 }
 
-#content{
-    clear: both;
-    text-align: center;
-    padding: 10px 0px;
-    overflow: auto;
+.hero-image {
+    display: block;
+    width: 100%;
+    max-height: 620px;
+    object-fit: cover;
+    border-radius: 1.25rem;
+    box-shadow: 0 1.5rem 3rem rgba(50, 38, 24, .18);
 }
 
-.imgContainer{
-    width: 500px;
-    height: 500px;
-    background-color: lightgray;
-    float: left;
+.eyebrow {
+    color: var(--wood);
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
 }
 
-.imgContainer img{
+.projects-heading {
+    max-width: 680px;
+    margin-bottom: 2.5rem;
+}
+
+.project-card {
+    height: 100%;
+    overflow: hidden;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    box-shadow: 0 .6rem 1.5rem rgba(50, 38, 24, .07);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 1rem 2rem rgba(50, 38, 24, .12);
+}
+
+.project-image-frame {
+    aspect-ratio: 4 / 3;
+    background: #e8e3d9;
+}
+
+.project-image {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
 }
 
-.projdesc{
-    width: 320px;
-    float: left;
-    padding-left: 50px;
+.project-card .card-body {
+    padding: 1.35rem;
 }
 
-.proj{
-    clear: both;
-    padding: 0px 125px;
-    overflow: hidden;   
+.project-card .card-title {
+    font-size: 1.25rem;
+    font-weight: 750;
 }
 
-.button{
-    float: left;
-    padding: 235px 5px;
+.project-card .card-text {
+    color: var(--muted);
+    line-height: 1.65;
 }
 
-.button:hover{
-    background-color: lightyellow;
+.image-count {
+    color: var(--muted);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
 }
 
-hr{
-    clear: both;
-    border: 2px solid black;
-    margin-top: 30px;
-    
+.carousel-control-prev,
+.carousel-control-next {
+    width: 15%;
+    opacity: .9;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    padding: 1.1rem;
+    background-size: 55%;
+    background-color: rgba(20, 18, 14, .7);
+    border-radius: 50%;
+}
+
+.about-panel {
+    max-width: 760px;
+    padding: clamp(2rem, 6vw, 4.5rem);
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 1.25rem;
+    box-shadow: 0 1.5rem 3rem rgba(50, 38, 24, .1);
+}
+
+.site-footer {
+    padding: 1.5rem 0;
+    color: var(--muted);
+    text-align: center;
+    border-top: 1px solid var(--line);
+}
+
+@media (max-width: 767.98px) {
+    .site-logo {
+        height: 48px;
+    }
+
+    .navbar-nav {
+        padding-top: .75rem;
+    }
+
+    .nav-link {
+        padding: .65rem .75rem !important;
+    }
+
+    .hero-section,
+    .page-section {
+        padding: 2.5rem 0 3.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .project-card {
+        transition: none;
+    }
 }

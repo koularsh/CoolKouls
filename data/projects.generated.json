@@ -1,0 +1,172 @@
+[
+    {
+        "title": "Houston Skyline",
+        "images": [
+            "images/Houston Skyline/houstonSkyline1.jpg",
+            "images/Houston Skyline/houstonSkyline2.jpg",
+            "images/Houston Skyline/houstonSkyline3.jpg",
+            "images/Houston Skyline/houstonSkyline4.jpg"
+        ],
+        "description": "A painting of the Houston skyline made with melted crayons in a floating frame, finished with a spotlight above it."
+    },
+    {
+        "title": "Texas Clock",
+        "images": [
+            "images/Texas Clock/texasClock1.jpg",
+            "images/Texas Clock/texasClock2.jpg",
+            "images/Texas Clock/texasClock3.jpg",
+            "images/Texas Clock/texasClock4.jpg"
+        ],
+        "description": "A clock made from wood and epoxy resin with a light inside."
+    },
+    {
+        "title": "Wall Clock",
+        "images": [
+            "images/Wall Clock/wallClock.jpg"
+        ],
+        "description": "A large wall clock made out of wood."
+    },
+    {
+        "title": "Sofa Table",
+        "images": [
+            "images/Sofa Table/sofaTable1.jpg",
+            "images/Sofa Table/sofaTable2.jpg"
+        ],
+        "description": "A small table that sits on a sofa armrest and holds remotes, a plate, and a cup."
+    },
+    {
+        "title": "Wall Painting",
+        "images": [
+            "images/Wall Painting/wallPainting.jpg"
+        ],
+        "description": "A three-dimensional building-top pattern painted directly on our wall."
+    },
+    {
+        "title": "Key Box",
+        "images": [
+            "images/Key Box/keyBox1.jpg",
+            "images/Key Box/keyBox2.jpg"
+        ],
+        "description": "A wooden key box that we built and painted."
+    },
+    {
+        "title": "Coat Hanger",
+        "images": [
+            "images/Coat Hanger/coatHanger.jpg"
+        ],
+        "description": "A decorative coat hanger made out of bamboo."
+    },
+    {
+        "title": "Pantry Sign",
+        "images": [
+            "images/Pantry Sign/pantrySign.jpg"
+        ],
+        "description": "A decorative handmade sign hung next to the pantry."
+    },
+    {
+        "title": "Fish Chandelier",
+        "images": [
+            "images/Fish Chandelier/fishChandelier1.jpg",
+            "images/Fish Chandelier/fishChandelier2.jpg"
+        ],
+        "description": "A fish-shaped chandelier made from wood, galvanized steel, PVC pipe, and mason jars."
+    },
+    {
+        "title": "Deer Head",
+        "images": [
+            "images/Deer Head/deerHead1.jpg",
+            "images/Deer Head/deerHead2.jpg"
+        ],
+        "description": "A geometric deer head assembled from many individual pieces of wood."
+    },
+    {
+        "title": "Phone/Headphone Stand",
+        "images": [
+            "images/Phone-Headphone Stand/phone-headphoneStand1.jpg",
+            "images/Phone-Headphone Stand/phone-headphoneStand2.jpg"
+        ],
+        "description": "A combined phone and headphone stand made out of wood."
+    },
+    {
+        "title": "Phone Stand",
+        "images": [
+            "images/Phone Stand/phoneStand.jpg"
+        ],
+        "description": "A simple wooden phone stand."
+    },
+    {
+        "title": "Expandable Phone Stand",
+        "images": [
+            "images/Expandable Phone Stand/expandablePhoneStand1.jpg",
+            "images/Expandable Phone Stand/expandablePhoneStand2.jpg",
+            "images/Expandable Phone Stand/expandablePhoneStand3.jpg",
+            "images/Expandable Phone Stand/expandablePhoneStand4.jpg"
+        ],
+        "description": "An adjustable phone stand that opens wider to hold larger phones."
+    },
+    {
+        "title": "Decorative Mirrors",
+        "images": [
+            "images/Decorative Mirrors/decorativeMirrors.jpg"
+        ],
+        "description": "A decorative wall piece made with mirrors and plastic spoons."
+    },
+    {
+        "title": "Modular Phone Stand",
+        "images": [
+            "images/Modular Phone Stand/phoneStand1.jpg",
+            "images/Modular Phone Stand/phoneStand2.jpg",
+            "images/Modular Phone Stand/phoneStand3.jpg"
+        ],
+        "description": "A portable wooden phone stand that comes apart and includes a slot for a charging cable."
+    },
+    {
+        "title": "Mantle Clock",
+        "images": [
+            "images/Mantle Clock/mantleClock.jpg"
+        ],
+        "description": "A mantle clock made from a section of tree trunk."
+    },
+    {
+        "title": "Eagle Statuette",
+        "images": [
+            "images/Eagle/eagleStatuette.jpg"
+        ],
+        "description": "A wooden eagle and display stand that we made and painted."
+    },
+    {
+        "title": "Hibiscus Tree",
+        "images": [
+            "images/Hibiscus Tree/hibiscusTree1.jpg",
+            "images/Hibiscus Tree/hibiscusTree2.jpg"
+        ],
+        "description": "The remains of a hibiscus tree transformed into a showpiece with remote-controlled, multicolored string lights."
+    },
+    {
+        "title": "Book Stand",
+        "images": [
+            "images/Book Stand/bookstand1.jpg",
+            "images/Book Stand/bookstand2.jpg"
+        ],
+        "description": "A book and tablet stand with three adjustable positions."
+    },
+    {
+        "title": "Decorative Bottles",
+        "images": [
+            "images/Decorative Bottles/bottle1.jpg",
+            "images/Decorative Bottles/bottle2.jpg",
+            "images/Decorative Bottles/bottle3.jpg",
+            "images/Decorative Bottles/bottle4.jpg"
+        ],
+        "description": "Glass bottles decorated and repurposed as colorful showpieces."
+    },
+    {
+        "title": "Showpiece Stands",
+        "images": [
+            "images/Showpiece Stands/showpieceStands1.jpg",
+            "images/Showpiece Stands/showpieceStands2.jpg",
+            "images/Showpiece Stands/showpieceStands3.jpg"
+        ],
+        "description": "Small wooden stands designed to hold showpieces or phones."
+    }
+]
