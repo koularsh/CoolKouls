@@ -1,5 +1,49 @@
 [
     {
+        "title": "Jewelry Organizer",
+        "description": "A jewelry organizer with space for bracelets, necklaces, and earrings."
+    },
+    {
+        "title": "Puppy Clock",
+        "description": "A puppy wall clock."
+    },
+    {
+        "title": "Flower Clock",
+        "description": "A wall clock in the shape of a flower."
+    },
+    {
+        "title": "Corner Desk",
+        "description": "An L shaped wooden desk."
+    },
+    {
+        "title": "Clock",
+        "description": "A wall clock made from popsicle sticks with beads saying 'time and tide wait for none'."
+    },
+    {
+        "title": "Butterfly Showpiece",
+        "description": "A metal showpiece that we painted and re-finished."
+    },
+    {
+        "title": "Checkerboard Wall",
+        "description": "Checkerboard pattern we painted on our wall."
+    },
+    {
+        "title": "Bracelets",
+        "description": "Handmade braceletes made from resin."
+    },
+    {
+        "title": "Marker Stand",
+        "description": "A stand for markers and an eraser."
+    },
+    {
+        "title": "Crate",
+        "description": "A wooden crate."
+    },
+    {
+        "title": "Wooden Clock",
+        "description": "A wall clock made from a tree trunk."
+    },
+    {
         "title": "Houston Skyline",
         "description": "A painting of the Houston skyline made with melted crayons in a floating frame, finished with a spotlight above it."
     },

@@ -88,11 +88,17 @@ main {
 .project-card {
     height: 100%;
     overflow: hidden;
+    cursor: zoom-in;
     background: var(--card);
     border: 1px solid var(--line);
     border-radius: 1rem;
     box-shadow: 0 .6rem 1.5rem rgba(50, 38, 24, .07);
     transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.project-card:focus-visible {
+    outline: 3px solid var(--wood);
+    outline-offset: 4px;
 }
 
 .project-card:hover {
@@ -145,6 +151,52 @@ main {
     background-size: 55%;
     background-color: rgba(20, 18, 14, .7);
     border-radius: 50%;
+}
+
+.project-modal {
+    --bs-modal-bg: #16140f;
+    --bs-modal-color: #fffdf8;
+}
+
+.project-modal .modal-content {
+    color: var(--bs-modal-color);
+    background: var(--bs-modal-bg);
+    border: 0;
+}
+
+.project-modal-header {
+    min-height: 74px;
+    background: rgba(22, 20, 15, .96);
+    border-bottom-color: rgba(255, 255, 255, .15);
+}
+
+.project-modal-header .btn-close {
+    flex: 0 0 auto;
+    margin-left: 1rem;
+}
+
+.modal-photo-count {
+    color: rgba(255, 255, 255, .65);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.project-modal-image-frame {
+    width: 100%;
+    height: calc(98vh - 74px);
+    height: calc(98dvh - 74px);
+    background: #0e0d0a;
+}
+
+.project-modal-image-frame .project-image {
+    object-fit: contain;
+}
+
+.project-modal .carousel-control-prev,
+.project-modal .carousel-control-next {
+    width: max(12%, 4rem);
 }
 
 .about-panel {

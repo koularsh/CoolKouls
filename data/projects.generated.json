@@ -1,5 +1,92 @@
 [
     {
+        "title": "Jewelry Organizer",
+        "images": [
+            "images/Jewelry Organizer/JewelryOrganizer1.jpg",
+            "images/Jewelry Organizer/JewelryOrganizer2.jpg"
+        ],
+        "description": "A jewelry organizer with space for bracelets, necklaces, and earrings."
+    },
+    {
+        "title": "Puppy Clock",
+        "images": [
+            "images/Puppy Clock/PuppyClock.jpg"
+        ],
+        "description": "A puppy wall clock."
+    },
+    {
+        "title": "Flower Clock",
+        "images": [
+            "images/Flower Clock/FlowerClock.jpg"
+        ],
+        "description": "A wall clock in the shape of a flower."
+    },
+    {
+        "title": "Corner Desk",
+        "images": [
+            "images/Corner Desk/CornerDesk.jpg"
+        ],
+        "description": "An L shaped wooden desk."
+    },
+    {
+        "title": "Clock",
+        "images": [
+            "images/Clock/Clock1.jpg",
+            "images/Clock/Clock2.jpg"
+        ],
+        "description": "A wall clock made from popsicle sticks with beads saying 'time and tide wait for none'."
+    },
+    {
+        "title": "Butterfly Showpiece",
+        "images": [
+            "images/Butterfly Showpiece/ButterflyShowpiece1.jpg",
+            "images/Butterfly Showpiece/ButterflyShowpiece2.jpg"
+        ],
+        "description": "A metal showpiece that we painted and re-finished."
+    },
+    {
+        "title": "Checkerboard Wall",
+        "images": [
+            "images/Checkerboard Wall/CheckerboardWall.jpg"
+        ],
+        "description": "Checkerboard pattern we painted on our wall."
+    },
+    {
+        "title": "Bracelets",
+        "images": [
+            "images/Bracelets/Bracelets1.jpg",
+            "images/Bracelets/Bracelets2.jpg",
+            "images/Bracelets/Bracelets3.jpg",
+            "images/Bracelets/Bracelets4.jpg",
+            "images/Bracelets/Bracelets5.jpg",
+            "images/Bracelets/Bracelets6.jpg"
+        ],
+        "description": "Handmade braceletes made from resin."
+    },
+    {
+        "title": "Marker Stand",
+        "images": [
+            "images/Marker Stand/MarkerStand1.jpg"
+        ],
+        "description": "A stand for markers and an eraser."
+    },
+    {
+        "title": "Crate",
+        "images": [
+            "images/Crate/Crate1.jpg",
+            "images/Crate/Crate2jpg.jpg",
+            "images/Crate/Crate3.jpg"
+        ],
+        "description": "A wooden crate."
+    },
+    {
+        "title": "Wooden Clock",
+        "images": [
+            "images/Wooden Clock/WoodenClock.jpg"
+        ],
+        "description": "A wall clock made from a tree trunk."
+    },
+    {
         "title": "Houston Skyline",
         "images": [
             "images/Houston Skyline/houstonSkyline1.jpg",
