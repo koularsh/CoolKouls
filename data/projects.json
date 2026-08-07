@@ -1,5 +1,96 @@
 [
     {
+        "title": "Herb/Flower Garden",
+        "tags": ["Gardening", "Decor"],
+        "folder": "Herb-Flower Garden",
+        "description": "A patio herb and flower garden decorated with a wall clock and an 'I Love My Patio' sign."
+    },
+    {
+        "title": "Clock and Patio Sign",
+        "tags": ["Clocks", "Wall Decor"],
+        "description": "A wall clock paired with a decorative 'I Love My Patio' sign."
+    },
+    {
+        "title": "Ocean Mirror",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A mirror framed with an ocean-inspired design."
+    },
+    {
+        "title": "Parametric Wall Art",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A parametric wall art installation illuminated with colorful lights."
+    },
+    {
+        "title": "Planter",
+        "tags": ["Gardening", "Decor"],
+        "description": "A planter built from cedar wood."
+    },
+    {
+        "title": "Mist Maker Stand",
+        "tags": ["Showpieces", "Decor", "Stands"],
+        "description": "A wooden display stand with a cement base, designed to hold a mist maker."
+    },
+    {
+        "title": "Pen Holder",
+        "tags": ["Organization", "Stands"],
+        "description": "A cement holder designed to organize pens and pencils."
+    },
+    {
+        "title": "Laundry Hamper",
+        "tags": ["Organization"],
+        "description": "A handmade wooden laundry hamper."
+    },
+    {
+        "title": "Horse Painting",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A small horse mural painted directly on the wall."
+    },
+    {
+        "title": "Target Stand",
+        "tags": ["Stands"],
+        "description": "An adjustable-height target stand built for air-gun practice."
+    },
+    {
+        "title": "Mirror Mosaic",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A decorative mosaic assembled from pieces of broken mirror."
+    },
+    {
+        "title": "Bird Painting",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A flock of birds painted directly on the wall."
+    },
+    {
+        "title": "Side Table",
+        "tags": ["Furniture"],
+        "description": "A contemporary side table with a geometric hexagonal design."
+    },
+    {
+        "title": "Paper Towel Holder",
+        "tags": ["Organization", "Stands"],
+        "description": "A wooden stand designed to hold a roll of paper towels."
+    },
+    {
+        "title": "Swing",
+        "tags": ["Furniture"],
+        "description": "A wooden swing made for the porch."
+    },
+    {
+        "title": "Bathroom Remodel",
+        "tags": ["Art", "Wall Decor", "Lighting"],
+        "description": "A bathroom remodel featuring new shelving, light fixtures, and mirrors."
+    },
+    {
+        "title": "Dragon Painting",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A dragon mural painted directly on the wall."
+    },
+    {
+        "title": "Slingshot",
+        "tags": ["Art"],
+        "description": "A handmade slingshot crafted from a tree branch."
+    },
+    {
         "title": "Jewelry Organizer",
         "tags": ["Jewelry", "Organization"],
         "description": "A jewelry organizer with space for bracelets, necklaces, and earrings."
@@ -7,7 +98,7 @@
     {
         "title": "Puppy Clock",
         "tags": ["Clocks", "Wall Decor"],
-        "description": "A puppy wall clock."
+        "description": "A playful wall clock featuring a puppy design."
     },
     {
         "title": "Flower Clock",
@@ -17,37 +108,37 @@
     {
         "title": "Corner Desk",
         "tags": ["Furniture"],
-        "description": "An L shaped wooden desk."
+        "description": "An L-shaped wooden corner desk."
     },
     {
         "title": "Clock",
         "tags": ["Clocks", "Wall Decor"],
-        "description": "A wall clock made from popsicle sticks with beads saying 'time and tide wait for none'."
+        "description": "A wall clock made from popsicle sticks, with beads spelling out 'Time and tide wait for none.'"
     },
     {
         "title": "Butterfly Showpiece",
         "tags": ["Showpieces", "Decor"],
-        "description": "A metal showpiece that we painted and re-finished."
+        "description": "A metal butterfly showpiece that we repainted and refinished."
     },
     {
         "title": "Checkerboard Wall",
         "tags": ["Art", "Wall Decor"],
-        "description": "Checkerboard pattern we painted on our wall."
+        "description": "A checkerboard pattern painted directly on our wall."
     },
     {
         "title": "Bracelets",
         "tags": ["Jewelry"],
-        "description": "Handmade braceletes made from resin."
+        "description": "Handmade bracelets crafted from resin."
     },
     {
         "title": "Marker Stand",
         "tags": ["Organization", "Stands"],
-        "description": "A stand for markers and an eraser."
+        "description": "A stand designed to organize markers and an eraser."
     },
     {
         "title": "Crate",
         "tags": ["Organization"],
-        "description": "A wooden crate."
+        "description": "A handmade wooden storage crate."
     },
     {
         "title": "Wooden Clock",
