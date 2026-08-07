@@ -1,132 +1,164 @@
 [
     {
         "title": "Jewelry Organizer",
+        "tags": ["Jewelry", "Organization"],
         "description": "A jewelry organizer with space for bracelets, necklaces, and earrings."
     },
     {
         "title": "Puppy Clock",
+        "tags": ["Clocks", "Wall Decor"],
         "description": "A puppy wall clock."
     },
     {
         "title": "Flower Clock",
+        "tags": ["Clocks", "Wall Decor"],
         "description": "A wall clock in the shape of a flower."
     },
     {
         "title": "Corner Desk",
+        "tags": ["Furniture"],
         "description": "An L shaped wooden desk."
     },
     {
         "title": "Clock",
+        "tags": ["Clocks", "Wall Decor"],
         "description": "A wall clock made from popsicle sticks with beads saying 'time and tide wait for none'."
     },
     {
         "title": "Butterfly Showpiece",
+        "tags": ["Showpieces", "Decor"],
         "description": "A metal showpiece that we painted and re-finished."
     },
     {
         "title": "Checkerboard Wall",
+        "tags": ["Art", "Wall Decor"],
         "description": "Checkerboard pattern we painted on our wall."
     },
     {
         "title": "Bracelets",
+        "tags": ["Jewelry"],
         "description": "Handmade braceletes made from resin."
     },
     {
         "title": "Marker Stand",
+        "tags": ["Organization", "Stands"],
         "description": "A stand for markers and an eraser."
     },
     {
         "title": "Crate",
+        "tags": ["Organization"],
         "description": "A wooden crate."
     },
     {
         "title": "Wooden Clock",
+        "tags": ["Clocks", "Wall Decor"],
         "description": "A wall clock made from a tree trunk."
     },
     {
         "title": "Houston Skyline",
+        "tags": ["Art", "Wall Decor"],
         "description": "A painting of the Houston skyline made with melted crayons in a floating frame, finished with a spotlight above it."
     },
     {
         "title": "Texas Clock",
+        "tags": ["Clocks", "Lighting", "Wall Decor"],
         "description": "A clock made from wood and epoxy resin with a light inside."
     },
     {
         "title": "Wall Clock",
+        "tags": ["Clocks", "Wall Decor"],
         "description": "A large wall clock made out of wood."
     },
     {
         "title": "Sofa Table",
+        "tags": ["Furniture"],
         "description": "A small table that sits on a sofa armrest and holds remotes, a plate, and a cup."
     },
     {
         "title": "Wall Painting",
+        "tags": ["Art", "Wall Decor"],
         "description": "A three-dimensional building-top pattern painted directly on our wall."
     },
     {
         "title": "Key Box",
+        "tags": ["Organization", "Wall Decor"],
         "description": "A wooden key box that we built and painted."
     },
     {
         "title": "Coat Hanger",
+        "tags": ["Organization", "Wall Decor"],
         "description": "A decorative coat hanger made out of bamboo."
     },
     {
         "title": "Pantry Sign",
+        "tags": ["Art", "Wall Decor"],
         "description": "A decorative handmade sign hung next to the pantry."
     },
     {
         "title": "Fish Chandelier",
+        "tags": ["Art", "Lighting"],
         "description": "A fish-shaped chandelier made from wood, galvanized steel, PVC pipe, and mason jars."
     },
     {
         "title": "Deer Head",
+        "tags": ["Showpieces", "Wall Decor"],
         "description": "A geometric deer head assembled from many individual pieces of wood."
     },
     {
         "title": "Phone/Headphone Stand",
+        "tags": ["Organization", "Stands"],
         "folder": "Phone-Headphone Stand",
         "description": "A combined phone and headphone stand made out of wood."
     },
     {
         "title": "Phone Stand",
+        "tags": ["Stands"],
         "description": "A simple wooden phone stand."
     },
     {
         "title": "Expandable Phone Stand",
+        "tags": ["Stands"],
         "description": "An adjustable phone stand that opens wider to hold larger phones."
     },
     {
         "title": "Decorative Mirrors",
+        "tags": ["Art", "Wall Decor"],
         "description": "A decorative wall piece made with mirrors and plastic spoons."
     },
     {
         "title": "Modular Phone Stand",
+        "tags": ["Stands"],
         "description": "A portable wooden phone stand that comes apart and includes a slot for a charging cable."
     },
     {
         "title": "Mantle Clock",
+        "tags": ["Clocks", "Decor"],
         "description": "A mantle clock made from a section of tree trunk."
     },
     {
         "title": "Eagle Statuette",
+        "tags": ["Showpieces", "Decor"],
         "folder": "Eagle",
         "description": "A wooden eagle and display stand that we made and painted."
     },
     {
         "title": "Hibiscus Tree",
+        "tags": ["Showpieces", "Lighting"],
         "description": "The remains of a hibiscus tree transformed into a showpiece with remote-controlled, multicolored string lights."
     },
     {
         "title": "Book Stand",
+        "tags": ["Stands"],
         "description": "A book and tablet stand with three adjustable positions."
     },
     {
         "title": "Decorative Bottles",
+        "tags": ["Showpieces", "Decor"],
         "description": "Glass bottles decorated and repurposed as colorful showpieces."
     },
     {
         "title": "Showpiece Stands",
+        "tags": ["Stands"],
         "description": "Small wooden stands designed to hold showpieces or phones."
     }
 ]

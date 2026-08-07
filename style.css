@@ -85,6 +85,64 @@ main {
     margin-bottom: 2.5rem;
 }
 
+.project-tools {
+    margin-bottom: 2rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+    box-shadow: 0 .5rem 1.25rem rgba(50, 38, 24, .06);
+}
+
+.project-search {
+    border-color: var(--line);
+    background: #fff;
+}
+
+.project-search:focus {
+    border-color: var(--wood);
+    box-shadow: 0 0 0 .25rem rgba(166, 83, 43, .18);
+}
+
+.tag-filter {
+    --bs-btn-color: var(--ink);
+    --bs-btn-bg: #fff;
+    --bs-btn-border-color: var(--line);
+    --bs-btn-hover-color: var(--wood-dark);
+    --bs-btn-hover-bg: #f5ede2;
+    --bs-btn-hover-border-color: #c9aa91;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--wood);
+    --bs-btn-active-border-color: var(--wood);
+    border-radius: 999px;
+    font-size: .9rem;
+    font-weight: 650;
+}
+
+.tag-filter.active {
+    color: #fff;
+    background: var(--wood);
+    border-color: var(--wood);
+}
+
+.clear-filters {
+    color: var(--wood-dark);
+    font-weight: 650;
+}
+
+.clear-filters:disabled {
+    color: var(--muted);
+    opacity: .55;
+}
+
+.empty-projects {
+    padding: clamp(2.5rem, 7vw, 5rem) 1rem;
+    text-align: center;
+    background: rgba(255, 253, 248, .6);
+    border: 1px dashed var(--line);
+    border-radius: 1rem;
+}
+
 .project-card {
     height: 100%;
     overflow: hidden;
@@ -129,6 +187,17 @@ main {
 .project-card .card-text {
     color: var(--muted);
     line-height: 1.65;
+}
+
+.project-tag {
+    padding: .28rem .6rem;
+    color: var(--wood-dark);
+    background: #f1e9dc;
+    border-radius: 999px;
+    font-size: .72rem;
+    font-weight: 750;
+    letter-spacing: .04em;
+    text-transform: uppercase;
 }
 
 .image-count {

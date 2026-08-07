@@ -35,7 +35,27 @@
                 <h1 class="display-5 fw-bold">Our projects</h1>
                 <p class="lead text-secondary mb-0">Wood, resin, light, paint, and whatever else the idea calls for.</p>
             </header>
-            <div id="projects-grid" class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" aria-live="polite"></div>
+
+            <section class="project-tools" aria-label="Search and filter projects">
+                <div class="mb-4">
+                    <label class="form-label fw-semibold" for="projectSearch">Search projects</label>
+                    <input class="form-control form-control-lg project-search" type="search" id="projectSearch" placeholder="Try “clock,” “wood,” or “phone”" autocomplete="off">
+                </div>
+                <div>
+                    <p class="form-label fw-semibold mb-2" id="tagFilterLabel">Filter by tag</p>
+                    <div class="tag-filters d-flex flex-wrap gap-2" id="tagFilters" role="group" aria-labelledby="tagFilterLabel"></div>
+                </div>
+                <div class="filter-status d-flex flex-wrap align-items-center justify-content-between gap-2 mt-4">
+                    <p class="mb-0 text-secondary" id="projectResultCount" aria-live="polite"></p>
+                    <button class="btn btn-link clear-filters p-0" type="button" id="clearFilters" disabled>Clear filters</button>
+                </div>
+            </section>
+
+            <div id="projects-grid" class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4"></div>
+            <div id="projects-empty" class="empty-projects d-none" role="status">
+                <h2 class="h4">No projects found</h2>
+                <p class="text-secondary mb-0">Try another search or clear some filters.</p>
+            </div>
             <div id="projects-error" class="alert alert-warning d-none mt-4" role="alert">
                 The projects could not be loaded. Please refresh the page and try again.
             </div>

@@ -80,6 +80,7 @@ def generate_manifest(projects: list[dict[str, object]]) -> list[dict[str, objec
         title = project.get("title")
         description = project.get("description")
         folder = project.get("folder", title)
+        tags = project.get("tags")
 
         if not isinstance(title, str) or not title.strip():
             errors.append(f"Project {position} needs a non-empty title.")
@@ -95,6 +96,19 @@ def generate_manifest(projects: list[dict[str, object]]) -> list[dict[str, objec
         if not isinstance(folder, str) or not folder.strip():
             errors.append(f'Project "{title}" has an invalid folder name.')
             continue
+        if (
+            not isinstance(tags, list)
+            or not tags
+            or any(not isinstance(tag, str) or not tag.strip() for tag in tags)
+        ):
+            errors.append(f'Project "{title}" needs at least one non-empty tag.')
+            continue
+
+        cleaned_tags = [tag.strip() for tag in tags]
+        normalized_tags = [tag.casefold() for tag in cleaned_tags]
+        if len(normalized_tags) != len(set(normalized_tags)):
+            errors.append(f'Project "{title}" contains duplicate tags.')
+            continue
 
         try:
             images = find_images(folder)
@@ -107,6 +121,7 @@ def generate_manifest(projects: list[dict[str, object]]) -> list[dict[str, objec
                 "title": title,
                 "images": images,
                 "description": description,
+                "tags": cleaned_tags,
             }
         )
 
