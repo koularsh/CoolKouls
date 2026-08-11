@@ -52,4 +52,10 @@ Then start a local server:
 python -m http.server 8000
 ```
 
-Visit `http://localhost:8000/home.html`. If the server is already running, you only need to regenerate the manifest and refresh the page after adding images or changing project information.
+Visit `http://localhost:8000/index.html`. If the server is already running, you only need to regenerate the manifest and refresh the page after adding images or changing project information.
+
+## Publish with GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` publishes the site whenever changes are pushed to the `main` branch. It regenerates the project catalog and prepares only the public website files.
+
+In the repository's GitHub settings, open **Pages** and select **GitHub Actions** as the source. After the first successful deployment, the website will be available at `https://koularsh.github.io/CoolKouls/`.
