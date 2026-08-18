@@ -1,8 +1,317 @@
 [
     {
-        "title": "Herb/Flower Garden",
+        "title": "Flower Well",
         "tags": ["Gardening", "Decor"],
-        "folder": "Herb-Flower Garden",
+        "description": "A wooden planter shaped like a wishing well and designed to display flowers."
+    },
+    {
+        "title": "Speaker Stand",
+        "tags": ["Furniture", "Stands"],
+        "description": "A compact wooden stand custom-built for our speaker."
+    },
+    {
+        "title": "Bag Organizer",
+        "tags": ["Furniture", "Organization"],
+        "description": "A wooden bag organizer with three compartments that can be adjusted to different sizes."
+    },
+    {
+        "title": "Coffee Table",
+        "tags": ["Furniture", "Decor"],
+        "description": "A square wooden coffee table assembled from individual wood blocks."
+    },
+    {
+        "title": "Side Table",
+        "tags": ["Furniture", "Decor"],
+        "description": "A small side table crafted from a tree trunk and resin."
+    },
+    {
+        "title": "Three-Candle Holder",
+        "tags": ["Lighting", "Decor"],
+        "description": "A wooden holder designed for three candles in glass cups."
+    },
+    {
+        "title": "Bathroom Cabinet",
+        "tags": ["Furniture", "Organization"],
+        "description": "A compact bathroom cabinet designed to organize toiletries and other essentials."
+    },
+    {
+        "title": "Hexagonal Clock",
+        "tags": ["Clocks", "Wall Decor"],
+        "description": "A green hexagonal wall clock with a butterfly design at its center."
+    },
+    {
+        "title": "Barn Door",
+        "tags": ["Home Improvement", "Decor"],
+        "description": "A wooden barn door built for our pantry."
+    },
+    {
+        "title": "Whale Tail",
+        "tags": ["Showpieces", "Decor"],
+        "description": "A decorative wooden whale tail carved from a tree trunk."
+    },
+    {
+        "title": "Autumn Wreath",
+        "tags": ["Decor", "Wall Decor"],
+        "description": "A decorative wreath made with colorful translucent leaves."
+    },
+    {
+        "title": "Christmas Wreath",
+        "tags": ["Christmas", "Decor", "Lighting", "Wall Decor"],
+        "description": "A handmade Christmas wreath decorated with pine cones and colorful lights."
+    },
+    {
+        "title": "Hanging Lanterns",
+        "tags": ["Lighting", "Decor"],
+        "description": "Two hanging lanterns made from wood and glass bottles, with candles inside."
+    },
+    {
+        "title": "Man Cave Bottle Opener",
+        "tags": ["Kitchen", "Decor", "Wall Decor"],
+        "description": "A wall-mounted Man Cave bottle opener with a wooden backing and decorative Texas-shaped accent."
+    },
+    {
+        "title": "Texas Bottle Opener",
+        "tags": ["Kitchen", "Decor", "Wall Decor"],
+        "description": "A Texas-themed wall-mounted bottle opener with a wooden backing and built-in cap catcher."
+    },
+    {
+        "title": "Monitor Stands",
+        "tags": ["Furniture", "Stands"],
+        "description": "A pair of wooden stands designed to raise computer monitors to a more ergonomic viewing height."
+    },
+    {
+        "title": "Rocking Chair",
+        "tags": ["Furniture"],
+        "description": "An old rocking chair restored with new upholstery."
+    },
+    {
+        "title": "Square Wooden Planter",
+        "tags": ["Gardening", "Decor"],
+        "description": "A square slatted wooden planter built to hold a potted plant."
+    },
+    {
+        "title": "Food Tray",
+        "tags": ["Kitchen"],
+        "description": "A wooden serving tray featuring the phrase 'Good food equals good mood.'"
+    },
+    {
+        "title": "Trellis",
+        "tags": ["Gardening"],
+        "description": "A custom wooden trellis built to support our kitchen plant."
+    },
+    {
+        "title": "Standing Desk",
+        "tags": ["Furniture"],
+        "description": "A custom height-adjustable standing desk with a built-in power strip, wireless charger, and storage drawer."
+    },
+    {
+        "title": "Earrings",
+        "tags": ["Jewelry"],
+        "description": "Handmade earrings crafted from resin."
+    },
+    {
+        "title": "Wooden Shark Showpiece",
+        "tags": ["Showpieces", "Wall Decor"],
+        "description": "A wooden shark showpiece featuring the phrase 'Don't fight the shark, be the shark.'"
+    },
+    {
+        "title": "Fan Trellis",
+        "tags": ["Gardening"],
+        "description": "A wooden plant trellis shaped like a fan."
+    },
+    {
+        "title": "Wooden Torch",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A torch-shaped wooden wall decoration with a stylized flame design."
+    },
+    {
+        "title": "Rustic Star",
+        "tags": ["Christmas", "Decor", "Wall Decor"],
+        "description": "A rustic wooden star with a Christmas ornament at its center."
+    },
+    {
+        "title": "Wooden Stars",
+        "tags": ["Christmas", "Decor", "Lighting", "Wall Decor"],
+        "description": "A set of large wooden Christmas stars, including one illuminated from behind."
+    },
+    {
+        "title": "Christmas Sign",
+        "tags": ["Christmas", "Decor"],
+        "description": "A handmade decorative sign created for the Christmas season."
+    },
+    {
+        "title": "Christmas Trees",
+        "tags": ["Christmas", "Decor"],
+        "description": "A pair of small wooden Christmas trees."
+    },
+    {
+        "title": "Christmas House",
+        "tags": ["Christmas", "Decor"],
+        "description": "A small wooden house decorated for the Christmas season."
+    },
+    {
+        "title": "Houston Skyline Clothes Hanger",
+        "tags": ["Art", "Organization", "Wall Decor"],
+        "description": "A wooden clothes hanger shaped like the Houston skyline."
+    },
+    {
+        "title": "Decorative Lamp",
+        "tags": ["Lighting", "Decor"],
+        "description": "A decorative wooden table lamp with a resin lampshade."
+    },
+    {
+        "title": "Tree-Root Sculpture",
+        "tags": ["Showpieces", "Decor"],
+        "description": "A decorative sculpture crafted from a tree root."
+    },
+    {
+        "title": "Wooden Owl",
+        "tags": ["Showpieces", "Decor"],
+        "description": "A playful wooden owl crafted from a section of tree trunk."
+    },
+    {
+        "title": "Pencil Holder",
+        "tags": ["Organization", "Stands"],
+        "description": "A wooden pen and pencil organizer with three gear-shaped holders."
+    },
+    {
+        "title": "Ceiling-Mounted Drying Rack",
+        "tags": ["Organization", "Home Improvement"],
+        "description": "A ceiling-mounted wooden clothes-drying rack that can be raised and lowered with a pulley system."
+    },
+    {
+        "title": "Turtle-Shaped Stool",
+        "tags": ["Furniture", "Decor"],
+        "description": "A small wooden stool with a playful turtle-shaped design."
+    },
+    {
+        "title": "La Toilette Sign",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A decorative sign above the bathroom door."
+    },
+    {
+        "title": "Heart Showpiece",
+        "tags": ["Showpieces", "Wall Decor", "Art"],
+        "description": "A heart-shaped wall display made with wood slices, colorful resin, and a glittered border."
+    },
+    {
+        "title": "Decorative Mirror",
+        "tags": ["Art", "Wall Decor"],
+        "description": "A small mirror with a decorative frame made from wood and epoxy resin."
+    },
+    {
+        "title": "Leaf Wall Art",
+        "tags": ["Showpieces", "Wall Decor"],
+        "description": "A large wooden wall display featuring layered leaves and colorful flowers."
+    },
+    {
+        "title": "Leaf Chandelier",
+        "tags": ["Art", "Lighting"],
+        "description": "A leaf-shaped wooden chandelier with resin lampshades."
+    },
+    {
+        "title": "Wooden Ship",
+        "tags": ["Showpieces", "Decor"],
+        "description": "A wooden sailboat crafted from a section of tree trunk."
+    },
+    {
+        "title": "Floating Shelf",
+        "tags": ["Furniture", "Organization"],
+        "description": "A wooden floating shelf designed to display decorative items."
+    },
+    {
+        "title": "Floating Console",
+        "tags": ["Furniture", "Organization", "Lighting"],
+        "description": "A wall-mounted wooden entertainment console with storage and blue accent lighting."
+    },
+    {
+        "title": "Accent Wall",
+        "tags": ["Art", "Wall Decor", "Home Improvement"],
+        "description": "A wooden accent wall created using the Shou Sugi Ban charring technique."
+    },
+    {
+        "title": "Cabinet Doors",
+        "tags": ["Home Improvement", "Organization"],
+        "description": "Shaker-style cabinet doors finished with custom dolphin handles."
+    },
+    {
+        "title": "Piggy Clock",
+        "tags": ["Clocks", "Wall Decor"],
+        "description": "A playful wall clock featuring a pig design."
+    },
+    {
+        "title": "Wall-Mounted Candle Holder",
+        "tags": ["Lighting", "Decor", "Wall Decor"],
+        "description": "A decorative wooden candle holder designed to be mounted on the wall."
+    },
+    {
+        "title": "Freestanding Candle Holder",
+        "tags": ["Lighting", "Decor"],
+        "description": "A decorative freestanding candle holder crafted from wood."
+    },
+    {
+        "title": "Three-Piece Candle Holder Set",
+        "tags": ["Lighting", "Decor"],
+        "description": "A coordinated set of three decorative wooden candle holders."
+    },
+    {
+        "title": "Arched Candle Holder",
+        "tags": ["Lighting", "Decor"],
+        "description": "A decorative wooden candle holder with a distinctive arched design."
+    },
+    {
+        "title": "Curved Candle Holders",
+        "tags": ["Lighting", "Decor"],
+        "description": "A pair of decorative wooden candle holders with curved profiles."
+    },
+    {
+        "title": "Bathroom Shelves",
+        "tags": ["Organization", "Home Improvement"],
+        "description": "Wooden bathroom shelves designed to organize toiletries and display decorative items."
+    },
+    {
+        "title": "Rustic Wall Planters",
+        "tags": ["Gardening", "Decor", "Wall Decor"],
+        "description": "Rustic wooden wall planters designed to display small plants."
+    },
+    {
+        "title": "Hanging Plant Holders",
+        "tags": ["Gardening", "Decor"],
+        "description": "Hanging wooden plant holders with plastic trays to collect excess water."
+    },
+    {
+        "title": "Attic Shelves",
+        "tags": ["Organization", "Home Improvement"],
+        "description": "Wooden shelving built to provide additional storage in our attic."
+    },
+    {
+        "title": "Brick-and-Pebble Pathway",
+        "tags": ["Gardening", "Home Improvement"],
+        "description": "A garden pathway made from bricks and pebbles, leading into our backyard."
+    },
+    {
+        "title": "Overhead Fence Trellis",
+        "tags": ["Gardening", "Home Improvement"],
+        "description": "An overhead wooden trellis attached to the fence to support climbing plants."
+    },
+    {
+        "title": "Picket Fence",
+        "tags": ["Gardening", "Decor", "Home Improvement"],
+        "description": "A low white wooden picket fence built to border garden beds."
+    },
+    {
+        "title": "Planter with Trellis",
+        "tags": ["Gardening", "Decor"],
+        "description": "A wooden planter with an attached trellis designed to support climbing plants."
+    },
+    {
+        "title": "Botanical Wall Hanger",
+        "tags": ["Organization", "Wall Decor", "Decor"],
+        "description": "A decorative wall-mounted hanger with botanical panels and multiple hooks, repainted and refinished."
+    },
+    {
+        "title": "Patio Herb and Flower Garden",
+        "tags": ["Gardening", "Decor"],
         "description": "A patio herb and flower garden decorated with a wall clock and an 'I Love My Patio' sign."
     },
     {
@@ -17,11 +326,11 @@
     },
     {
         "title": "Parametric Wall Art",
-        "tags": ["Art", "Wall Decor"],
+        "tags": ["Art", "Wall Decor", "Lighting"],
         "description": "A parametric wall art installation illuminated with colorful lights."
     },
     {
-        "title": "Planter",
+        "title": "Cedar Planter",
         "tags": ["Gardening", "Decor"],
         "description": "A planter built from cedar wood."
     },
@@ -61,23 +370,23 @@
         "description": "A flock of birds painted directly on the wall."
     },
     {
-        "title": "Side Table",
+        "title": "End Table",
         "tags": ["Furniture"],
-        "description": "A contemporary side table with a geometric hexagonal design."
+        "description": "A contemporary end table with a geometric hexagonal design."
     },
     {
         "title": "Paper Towel Holder",
-        "tags": ["Organization", "Stands"],
+        "tags": ["Kitchen", "Organization", "Stands"],
         "description": "A wooden stand designed to hold a roll of paper towels."
     },
     {
         "title": "Swing",
         "tags": ["Furniture"],
-        "description": "A wooden swing made for the porch."
+        "description": "A wooden porch swing with built-in cup holders."
     },
     {
         "title": "Bathroom Remodel",
-        "tags": ["Art", "Wall Decor", "Lighting"],
+        "tags": ["Home Improvement", "Organization", "Wall Decor", "Lighting"],
         "description": "A bathroom remodel featuring new shelving, light fixtures, and mirrors."
     },
     {
@@ -111,13 +420,13 @@
         "description": "An L-shaped wooden corner desk."
     },
     {
-        "title": "Clock",
+        "title": "Popsicle-Stick Clock",
         "tags": ["Clocks", "Wall Decor"],
         "description": "A wall clock made from popsicle sticks, with beads spelling out 'Time and tide wait for none.'"
     },
     {
         "title": "Butterfly Showpiece",
-        "tags": ["Showpieces", "Decor"],
+        "tags": ["Showpieces", "Decor", "Wall Decor"],
         "description": "A metal butterfly showpiece that we repainted and refinished."
     },
     {
@@ -147,7 +456,7 @@
     },
     {
         "title": "Houston Skyline",
-        "tags": ["Art", "Wall Decor"],
+        "tags": ["Art", "Wall Decor", "Lighting"],
         "description": "A painting of the Houston skyline made with melted crayons in a floating frame, finished with a spotlight above it."
     },
     {
@@ -156,19 +465,19 @@
         "description": "A clock made from wood and epoxy resin with a light inside."
     },
     {
-        "title": "Wall Clock",
+        "title": "Photo Wall Clock",
         "tags": ["Clocks", "Wall Decor"],
-        "description": "A large wall clock made out of wood."
+        "description": "A large wooden wall clock accented with colorful blocks and framed photographs."
     },
     {
-        "title": "Sofa Table",
+        "title": "Sofa Armrest Table",
         "tags": ["Furniture"],
         "description": "A small table that sits on a sofa armrest and holds remotes, a plate, and a cup."
     },
     {
-        "title": "Wall Painting",
+        "title": "Geometric Staircase Wall",
         "tags": ["Art", "Wall Decor"],
-        "description": "A three-dimensional building-top pattern painted directly on our wall."
+        "description": "A three-dimensional geometric cube pattern painted beneath the staircase."
     },
     {
         "title": "Key Box",
@@ -178,11 +487,11 @@
     {
         "title": "Coat Hanger",
         "tags": ["Organization", "Wall Decor"],
-        "description": "A decorative coat hanger made out of bamboo."
+        "description": "A decorative coat hanger crafted from bamboo."
     },
     {
         "title": "Pantry Sign",
-        "tags": ["Art", "Wall Decor"],
+        "tags": ["Kitchen", "Art", "Wall Decor"],
         "description": "A decorative handmade sign hung next to the pantry."
     },
     {
@@ -199,7 +508,7 @@
         "title": "Phone/Headphone Stand",
         "tags": ["Organization", "Stands"],
         "folder": "Phone-Headphone Stand",
-        "description": "A combined phone and headphone stand made out of wood."
+        "description": "A combined phone and headphone stand crafted from wood."
     },
     {
         "title": "Phone Stand",
@@ -222,14 +531,13 @@
         "description": "A portable wooden phone stand that comes apart and includes a slot for a charging cable."
     },
     {
-        "title": "Mantle Clock",
+        "title": "Mantel Clock",
         "tags": ["Clocks", "Decor"],
-        "description": "A mantle clock made from a section of tree trunk."
+        "description": "A mantel clock made from a section of tree trunk."
     },
     {
         "title": "Eagle Statuette",
         "tags": ["Showpieces", "Decor"],
-        "folder": "Eagle",
         "description": "A wooden eagle and display stand that we made and painted."
     },
     {

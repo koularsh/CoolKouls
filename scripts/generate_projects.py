@@ -81,6 +81,7 @@ def generate_manifest(projects: list[dict[str, object]]) -> list[dict[str, objec
         description = project.get("description")
         folder = project.get("folder", title)
         tags = project.get("tags")
+        draft = project.get("draft", False)
 
         if not isinstance(title, str) or not title.strip():
             errors.append(f"Project {position} needs a non-empty title.")
@@ -89,6 +90,12 @@ def generate_manifest(projects: list[dict[str, object]]) -> list[dict[str, objec
             errors.append(f'Duplicate project title: "{title}"')
             continue
         seen_titles.add(title)
+
+        if not isinstance(draft, bool):
+            errors.append(f'Project "{title}" has an invalid draft value; use true or false.')
+            continue
+        if draft:
+            continue
 
         if not isinstance(description, str) or not description.strip():
             errors.append(f'Project "{title}" needs a non-empty description.')
@@ -144,8 +151,11 @@ def main() -> int:
     OUTPUT_FILE.write_text(output, encoding="utf-8")
 
     image_count = sum(len(project["images"]) for project in manifest)
+    draft_count = sum(project.get("draft") is True for project in projects)
     print(f"Generated {OUTPUT_FILE.relative_to(PROJECT_ROOT)}")
-    print(f"Found {len(manifest)} projects and {image_count} images.")
+    print(f"Found {len(manifest)} published projects and {image_count} images.")
+    if draft_count:
+        print(f"Skipped {draft_count} draft projects.")
     return 0
 
 

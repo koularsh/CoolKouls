@@ -38,6 +38,21 @@ The generator searches each project folder and its subfolders for `.avif`, `.gif
 
 `data/projects.generated.json` is generated for the website and should be committed when publishing the site. Do not edit that file by hand; your changes would be replaced the next time the generator runs.
 
+### Draft projects
+
+Projects can be prepared before their images and descriptions are ready:
+
+```json
+{
+    "title": "Project name",
+    "tags": [],
+    "description": "",
+    "draft": true
+}
+```
+
+The generator skips draft projects, so unfinished entries and empty image folders do not affect the website. When a project is ready, add its images, description, and tags, then remove the `draft` property (or change it to `false`) before running the generator.
+
 ## View the site locally
 
 Generate the project manifest first:
